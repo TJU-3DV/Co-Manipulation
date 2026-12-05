@@ -11,6 +11,14 @@
 
 <p align="center"><em>Tianjin University</em></p>
 
+<p align="center">
+  <a href="https://www.buzhenhuang.com/works/Co-Manipulation.html">🌐 Project Page</a> &nbsp;&middot;&nbsp;
+  <a href="https://arxiv.org/abs/2610.14911">📄 arXiv</a>
+</p>
+
+
+
+
 <div style="text-align: center;">
     <img src="assets/teaser.png" alt="Teaser" width=100% >
 </div>
